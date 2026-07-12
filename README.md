@@ -10,7 +10,7 @@ This repository is not affiliated with the original project.
 The code in this repository is subject to two separate licenses, depending on
 its origin.
 
-- All code originally from the upstream repository (LLC_MOD_Toolbox) remains
+- All code originally from LocalizeLimbusCompany/LLC_MOD_Toolbox remains
   under the MIT License. The full text is in `LICENSE.MIT.txt`.
 
 - All code added or substantially modified in this fork is licensed under the
